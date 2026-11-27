@@ -6,6 +6,16 @@ Initial **Windows and Linux preview builds powered by gbcllr**, with adaptive ov
 
 Enhancements use gbcllr native mod packages, hooks and host services. The original cartridge is read-only and is never patched or rebuilt. This source repository starts directly on gbcllr; it has no earlier fork implementation or `legacy` branch.
 
+## Screenshots
+
+### Viewport sizes
+
+#### Crystal
+
+| Original | Landscape | Portrait |
+| --- | --- | --- |
+| ![Crystal — Original](docs/screenshots/crystal-normal.png) | ![Crystal — Landscape](docs/screenshots/crystal-landscape.png) | ![Crystal — Portrait](docs/screenshots/crystal-portrait.png) |
+
 ## Builds and current scope
 
 Initial preview validation is complete for the delivered Windows/Linux builds. Comprehensive game-content, connected-play and sustained performance qualification remain ongoing. See the pinned engine’s `STATUS.md` for the accepted scope and limitations.
