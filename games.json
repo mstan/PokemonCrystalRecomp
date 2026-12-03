@@ -1,9 +1,12 @@
 {
+  "format": 2,
+  "id": "pokemon-crystal",
+  "name": "Pokémon Crystal",
   "engine_revision": "9b106fed6022183f889e809b03bf2c0f6d462280",
   "default": "crystal",
   "games": {
     "crystal": {
-      "title": "PokÃ©mon Crystal",
+      "title": "Pokémon Crystal",
       "model": "cgb",
       "sha256": "fdcc3c8c43813cf8731fc037d2a6d191bac75439c34b24ba1c27526e6acdc8a2",
       "boxart": "assets/boxart/crystal.tga"
